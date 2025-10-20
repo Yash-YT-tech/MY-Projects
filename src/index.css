@@ -1,0 +1,29 @@
+/* stylelint-disable at-rule-no-unknown */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-text font-sans antialiased;
+    overflow-x: hidden; /* Prevent horizontal scroll from animations */
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-text;
+  }
+  a {
+    @apply text-primary hover:text-accent transition-colors duration-300;
+  }
+  /* Frosted glass effect */
+  .frosted-glass {
+    background-color: rgba(40, 40, 40, 0.6); /* surface with transparency */
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(47, 47, 47, 0.3); /* border with transparency */
+  }
+}
